@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <title>Password Generator</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Password Generator</h1>
+      <form id="passwordForm">
+        <label for="length">Taille Password :
+          <input type="number" id="length" name="length" min="4" max="32" value="12" required>
+        </label>
+
+        <label for="includeUppercase">
+          <input type="checkbox" id="includeUppercase" name="includeUppercase" checked>
+          Inclure Lettres Majuscules
+        </label>
+        
+        <label for="includeLowercase">
+          <input type="checkbox" id="includeLowercase" name="includeLowercase" checked>
+          Inclure Lettres Minuscules
+        </label>
+        
+        <label for="includeNumbers">
+          <input type="checkbox" id="includeNumbers" name="includeNumbers" checked>
+          Inclure Nombres
+        </label>
+        
+        <label for="includeSymbols">
+          <input type="checkbox" id="includeSymbols" name="includeSymbols">
+          Inclure Symboles
+        </label>
+        
+        <button type="submit" id="generateBtn">Générer Password</button>
+      </form>
+      
+      <div class="result">
+        <h2>Password Généré :</h2>
+        <p id="generatedPassword"></p>
+        <button type="button" id="copyButton">📋 Copier</button>
+        <span id="copyFeedback"></span>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
